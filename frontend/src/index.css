@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #05080f;
+    color: #e2e8f0;
+  }
+}
+
+.gcs-panel {
+  @apply bg-[#0c1322]/90 border border-[#1d2c48] rounded-xl backdrop-blur-md;
+}
+
+.gcs-btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg px-3 py-2 text-xs font-medium tracking-wide transition-all duration-150 disabled:opacity-40 disabled:cursor-not-allowed border;
+}
+
+.gcs-btn-primary {
+  @apply gcs-btn bg-cyan-500/15 border-cyan-400/50 text-cyan-200 hover:bg-cyan-500/25 hover:border-cyan-300;
+}
+
+.gcs-btn-neutral {
+  @apply gcs-btn bg-slate-800/70 border-slate-700/80 text-slate-200 hover:bg-slate-700/80;
+}
+
+.gcs-btn-warn {
+  @apply gcs-btn bg-amber-500/15 border-amber-400/50 text-amber-200 hover:bg-amber-500/25;
+}
+
+.gcs-btn-danger {
+  @apply gcs-btn bg-red-600/20 border-red-500/60 text-red-200 hover:bg-red-600/35;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #070b14;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e2f4f;
+  border-radius: 999px;
+}
